@@ -2,4 +2,4 @@
 Laboratory work 10 — EDA of Digtrace dataset
 
 
-Ссылка на датасет https://drive.google.com/drive/folders/1iHwL1WX92Cp-UQ581upRgHhtFFUPCnW9
+Ссылка на датасет https://drive.google.com/file/d/1dEq6EsaLJyjfCwT9YJk2VJZsRidUmBP9/view?usp=sharing
